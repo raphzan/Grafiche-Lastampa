@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Il paradosso dei falsi positivi – La Stampa</title>
+<style>
+  html,body{margin:0;padding:0;background:transparent}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  aside{margin:0 !important}
+  aside a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<style>
+  .lsbox-fp{background:#f2f2f2;border-radius:6px;padding:28px 24px 20px;margin:32px 0;font-family:inherit;color:#1a1a1a;line-height:1.4;box-sizing:border-box}
+  .lsbox-fp *{box-sizing:border-box}
+  .lsbox-fp__kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#666;margin:0 0 6px}
+  .lsbox-fp__title{font-size:22px;font-weight:700;margin:0 0 6px}
+  .lsbox-fp__intro{font-size:15px;color:#444;margin:0 0 20px}
+  .lsbox-fp__steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 24px;padding:0;list-style:none}
+  .lsbox-fp__step{background:#fff;border:1px solid #ddd;border-radius:6px;padding:12px 14px}
+  .lsbox-fp__step strong{display:block;font-size:24px;font-weight:800;line-height:1.1;margin:0 0 4px}
+  .lsbox-fp__step span{font-size:13px;color:#444}
+  .lsbox-fp__chart{background:#fff;border:1px solid #ddd;border-radius:6px;padding:16px 14px;margin:0 0 16px}
+  .lsbox-fp__label{font-size:14px;font-weight:700;margin:0 0 12px}
+  .lsbox-fp__dots{font-size:22px;line-height:1.15;letter-spacing:3px;margin:0 0 14px;max-width:560px;word-break:break-all;font-family:Arial,Helvetica,sans-serif}
+  .lsbox-fp__ko{color:#e07b6f}
+  .lsbox-fp__ok{color:#1d4e89}
+  .lsbox-fp__legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:#333;margin:0;padding:0;list-style:none}
+  .lsbox-fp__legend li{display:flex;align-items:center;gap:6px}
+  .lsbox-fp__legend b{font-size:16px;font-family:Arial,Helvetica,sans-serif}
+  .lsbox-fp__result{border-left:4px solid #c0392b;background:#fff;padding:10px 14px;font-size:16px;margin:0 0 14px}
+  .lsbox-fp__result strong{color:#c0392b}
+  .lsbox-fp__source{border-top:1px solid #ccc;padding-top:12px;font-size:12px;color:#777;margin:0}
+  @media (max-width:640px){
+    .lsbox-fp{padding:24px 16px 16px}
+    .lsbox-fp__steps{grid-template-columns:1fr}
+    .lsbox-fp__dots{font-size:20px;letter-spacing:2px}
+  }
+</style>
+
+<aside class="lsbox-fp" aria-label="Il paradosso dei falsi positivi: esempio illustrativo con numeri ipotetici">
+  <p class="lsbox-fp__kicker">Esempio illustrativo</p>
+  <h3 class="lsbox-fp__title">Il paradosso dei falsi positivi</h3>
+  <p class="lsbox-fp__intro">Perché anche un algoritmo molto preciso sbaglia spesso quando deve prevedere un fenomeno raro</p>
+
+  <ol class="lsbox-fp__steps">
+    <li class="lsbox-fp__step"><strong>100.000</strong><span>persone analizzate. Solo 100 (lo 0,1%) commetteranno un certo reato</span></li>
+    <li class="lsbox-fp__step"><strong>99%</strong><span>di accuratezza dell’algoritmo: individua 99 colpevoli su 100, ma sbaglia sull’1% degli altri</span></li>
+    <li class="lsbox-fp__step"><strong>1.098</strong><span>persone segnalate: 99 colpevoli e 999 innocenti</span></li>
+  </ol>
+
+  <div class="lsbox-fp__chart">
+    <p class="lsbox-fp__label">Le 1.098 persone segnalate dall’algoritmo</p>
+    <p class="lsbox-fp__dots" role="img" aria-label="Su 110 pallini, 10 sono colpevoli e 100 innocenti"><span class="lsbox-fp__ok">●●●●●●●●●●</span><span class="lsbox-fp__ko">●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●●</span></p>
+    <ul class="lsbox-fp__legend">
+      <li><b class="lsbox-fp__ok">●</b>Colpevoli individuati (99)</li>
+      <li><b class="lsbox-fp__ko">●</b>Innocenti segnalati per errore (999)</li>
+      <li>Ogni pallino = circa 10 persone</li>
+    </ul>
+  </div>
+
+  <p class="lsbox-fp__result">Risultato: <strong>oltre 9 persone segnalate su 10 sono innocenti</strong>.</p>
+  <p class="lsbox-fp__source">Esempio illustrativo con numeri ipotetici, non riferito a sistemi reali. Elaborazione La Stampa.</p>
+</aside>
+<script>
+/* Comunica l'altezza alla pagina che ospita l'iframe (formati Datawrapper e generico) */
+(function(){
+  var id = "gta6-falsi-positivi", last = 0;
+  function send(){
+    var h = Math.ceil(document.documentElement.getBoundingClientRect().height);
+    if (h === last) return; last = h;
+    try {
+      var dw = {}; dw[id] = h;
+      window.parent.postMessage({"datawrapper-height": dw}, "*");
+      window.parent.postMessage({type: "embed-size", id: id, height: h}, "*");
+    } catch (e) {}
+  }
+  window.addEventListener("load", send);
+  window.addEventListener("resize", send);
+  if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+  send();
+})();
+</script>
+</body>
+</html>
