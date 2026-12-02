@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cosa dice davvero il contratto – La Stampa</title>
+<style>
+  html,body{margin:0;padding:0;background:transparent}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  aside{margin:0 !important}
+  aside a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<style>
+  .lsbox-tos{background:#f2f2f2;border-radius:6px;padding:28px 24px 20px;margin:32px 0;font-family:inherit;color:#1a1a1a;line-height:1.4;box-sizing:border-box}
+  .lsbox-tos *{box-sizing:border-box}
+  .lsbox-tos__kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#666;margin:0 0 6px}
+  .lsbox-tos__title{font-size:22px;font-weight:700;margin:0 0 6px}
+  .lsbox-tos__intro{font-size:15px;color:#444;margin:0 0 20px}
+  .lsbox-tos__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 20px}
+  .lsbox-tos__card{background:#fff;border-radius:6px;border:1px solid #ddd;padding:16px 14px 14px;display:flex;flex-direction:column}
+  .lsbox-tos__art{display:inline-block;align-self:flex-start;background:#1a1a1a;color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;padding:4px 9px;border-radius:4px;margin:0 0 10px}
+  .lsbox-tos__label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#888;margin:0 0 4px}
+  .lsbox-tos__what{font-size:14px;color:#333;margin:0 0 14px;flex-grow:1}
+  .lsbox-tos__plain{border-top:1px dashed #ccc;padding-top:10px;margin:0}
+  .lsbox-tos__plain .lsbox-tos__label{color:#1d4e89}
+  .lsbox-tos__plain p{font-size:15px;font-weight:700;margin:0}
+  .lsbox-tos__note{border-top:1px solid #ccc;padding-top:12px;font-size:14px;margin:0 0 8px}
+  .lsbox-tos__source{font-size:12px;color:#777;margin:0}
+  @media (max-width:640px){
+    .lsbox-tos{padding:24px 16px 16px}
+    .lsbox-tos__grid{grid-template-columns:1fr}
+  }
+</style>
+
+<aside class="lsbox-tos" aria-label="Cosa dicono davvero i Termini di Servizio di Take-Two sull'intelligenza artificiale">
+  <p class="lsbox-tos__kicker">Il contratto</p>
+  <h3 class="lsbox-tos__title">Cosa dice davvero il contratto</h3>
+  <p class="lsbox-tos__intro">Le tre clausole dei Termini di Servizio di Take-Two che parlano di intelligenza artificiale e contenuti</p>
+
+  <div class="lsbox-tos__grid">
+    <div class="lsbox-tos__card">
+      <span class="lsbox-tos__art">Art. 7.5</span>
+      <p class="lsbox-tos__label">Cosa prevede</p>
+      <p class="lsbox-tos__what">Take-Two può usare algoritmi, machine learning e altre tecnologie nei sistemi di moderazione e filtraggio dei contenuti</p>
+      <div class="lsbox-tos__plain">
+        <p class="lsbox-tos__label">In parole semplici</p>
+        <p>L’AI serve a controllare i contenuti</p>
+      </div>
+    </div>
+
+    <div class="lsbox-tos__card">
+      <span class="lsbox-tos__art">Art. 2.3</span>
+      <p class="lsbox-tos__label">Cosa prevede</p>
+      <p class="lsbox-tos__what">Agli utenti è vietato usare servizi e contenuti dell’azienda per sviluppare o addestrare sistemi di intelligenza artificiale generativa</p>
+      <div class="lsbox-tos__plain">
+        <p class="lsbox-tos__label">In parole semplici</p>
+        <p>Tu non puoi usare il gioco per allenare un’AI</p>
+      </div>
+    </div>
+
+    <div class="lsbox-tos__card">
+      <span class="lsbox-tos__art">Art. 5</span>
+      <p class="lsbox-tos__label">Cosa prevede</p>
+      <p class="lsbox-tos__what">Video, immagini, registrazioni audio, clip e altri contenuti possono essere oggetto di diritti di utilizzo e di sublicenza</p>
+      <div class="lsbox-tos__plain">
+        <p class="lsbox-tos__label">In parole semplici</p>
+        <p>Ciò che carichi può essere riutilizzato</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="lsbox-tos__note">Sono clausole comuni nel settore. Nessuna descrive un uso predittivo dei dati.</p>
+  <p class="lsbox-tos__source">Fonte: <a href="https://www.take2games.com/legal" target="_blank" rel="noopener">Termini di Servizio di Take-Two Interactive</a>.</p>
+</aside>
+<script>
+/* Comunica l'altezza alla pagina che ospita l'iframe (formati Datawrapper e generico) */
+(function(){
+  var id = "gta6-contratto", last = 0;
+  function send(){
+    var h = Math.ceil(document.documentElement.getBoundingClientRect().height);
+    if (h === last) return; last = h;
+    try {
+      var dw = {}; dw[id] = h;
+      window.parent.postMessage({"datawrapper-height": dw}, "*");
+      window.parent.postMessage({type: "embed-size", id: id, height: h}, "*");
+    } catch (e) {}
+  }
+  window.addEventListener("load", send);
+  window.addEventListener("resize", send);
+  if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+  send();
+})();
+</script>
+</body>
+</html>
